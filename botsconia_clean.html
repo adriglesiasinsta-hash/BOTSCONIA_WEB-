@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Botsconia — Automatización e Inteligencia Artificial</title>
+<meta name="description" content="Botsconia diseña sistemas de automatización con IA para empresas. Workflows inteligentes, agentes de voz y procesos autónomos de última generación.">
+<meta name="keywords" content="automatización IA, agentes inteligentes, workflows, asistentes de voz IA, automatización empresarial, inteligencia artificial empresas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="botsconia.css">
+</head>
+<body>
+
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-bar"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo" aria-label="Botsconia inicio">
+    <div class="nav-logo-icon" aria-hidden="true">
+      <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 4h10M3 8h7M3 12h9" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="12" cy="8" r="2" fill="white" opacity="0.5"/>
+      </svg>
+    </div>
+    Botsconia
+  </a>
+
+  <ul class="nav-center" role="list">
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#how">Proceso</a></li>
+    <li><a href="#capabilities">Tecnología</a></li>
+    <li><a href="#team">Equipo</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <a href="mailto:botsconia@gmail.com" class="nav-contact-link">botsconia@gmail.com</a>
+    <a href="#contact" class="btn-nav">Hablar con nosotros</a>
+  </div>
+
+  <button class="nav-burger" id="burger" aria-label="Menú" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="nav-drawer" id="drawer" role="navigation" aria-label="Navegación móvil">
+  <a href="#services" class="drawer-link">Servicios</a>
+  <a href="#how" class="drawer-link">Proceso</a>
+  <a href="#capabilities" class="drawer-link">Tecnología</a>
+  <a href="#team" class="drawer-link">Equipo</a>
+  <a href="#contact" class="btn-nav">Hablar con nosotros →</a>
+</div>
+
+<!-- ════════════ HERO ════════════ -->
+<section id="hero" aria-labelledby="hero-heading">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+
+  <div class="hero-badge" aria-label="Estado: automatización activa">
+    <span class="hero-badge-dot" aria-hidden="true"></span>
+    Automatización · Inteligencia Artificial · Agentes · Voz IA
+  </div>
+
+  <h1 class="hero-title" id="hero-heading">
+    Automatiza tu empresa<br>
+    con <em>inteligencia</em> real
+  </h1>
+
+  <p class="hero-sub">
+    Diseñamos sistemas de automatización y agentes inteligentes que eliminan el trabajo repetitivo. Workflows a medida, asistentes de voz y procesos autónomos que escalan con tu negocio.
+  </p>
+
+  <div class="hero-actions">
+    <a href="#contact" class="btn-primary">
+      Empezar ahora
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <a href="#services" class="btn-secondary">
+      Ver qué hacemos
+    </a>
+  </div>
+
+  <div class="hero-trust" role="list" aria-label="Características principales">
+    <div class="trust-item" role="listitem">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      Disponibilidad 24/7
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item" role="listitem">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      Integración sin fricción
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item" role="listitem">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      Soluciones a medida
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item" role="listitem">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      Escalabilidad ilimitada
+    </div>
+  </div>
+
+  <!-- Floating workflow visualization -->
+  <div class="hero-visual" aria-hidden="true">
+    <div class="flow-card card-1">
+      <div class="flow-card-icon blue">🤖</div>
+      <span>Agente IA activo</span>
+      <div class="status-badge"><span class="status-dot"></span>live</div>
+    </div>
+    <div class="flow-card card-2">
+      <div class="flow-card-icon green">⚡</div>
+      <span>n8n workflow</span>
+    </div>
+    <div class="flow-card card-3">
+      <div class="flow-card-icon amber">🎤</div>
+      <span>Voz hiperrealista</span>
+    </div>
+    <div class="flow-card card-4">
+      <div class="flow-card-icon purple">💬</div>
+      <span>WhatsApp automatizado</span>
+    </div>
+    <div class="flow-card card-5">
+      <div class="flow-card-icon blue">📊</div>
+      <span>Base de datos en tiempo real</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section" aria-hidden="true">
+  <div class="marquee-track" id="marquee-track">
+    <span class="marquee-item">Automatización Empresarial <span class="pill">IA</span></span>
+    <span class="marquee-item">Asistentes de Voz IA <span class="pill">Tiempo real</span></span>
+    <span class="marquee-item">Workflows Inteligentes</span>
+    <span class="marquee-item">Agentes Autónomos <span class="pill">IA</span></span>
+    <span class="marquee-item">Integración de Sistemas</span>
+    <span class="marquee-item">Procesos Inteligentes</span>
+    <span class="marquee-item">Atención al Cliente 24/7</span>
+    <span class="marquee-item">Reservas Automáticas</span>
+    <span class="marquee-item">Automatización Empresarial <span class="pill">IA</span></span>
+    <span class="marquee-item">Asistentes de Voz IA <span class="pill">Tiempo real</span></span>
+    <span class="marquee-item">Workflows Inteligentes</span>
+    <span class="marquee-item">Agentes Autónomos <span class="pill">IA</span></span>
+    <span class="marquee-item">Integración de Sistemas</span>
+    <span class="marquee-item">Procesos Inteligentes</span>
+    <span class="marquee-item">Atención al Cliente 24/7</span>
+    <span class="marquee-item">Reservas Automáticas</span>
+  </div>
+</div>
+
+<!-- ════════════ SERVICES ════════════ -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="section-wrap">
+    <div class="services-header">
+      <div class="reveal">
+        <p class="section-eyebrow" aria-hidden="true">Lo que construimos</p>
+        <h2 class="section-title" id="services-heading">
+          Automatización que<br>trabaja <em>por ti</em>
+        </h2>
+      </div>
+      <p class="section-desc reveal reveal-delay-2">
+        Diseñamos sistemas de IA que se integran en tus procesos actuales. Sin cambiar lo que ya usas, sin curvas de aprendizaje, sin fricciones.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <p class="card-num" aria-hidden="true">01</p>
+        <div class="card-icon-wrap" aria-hidden="true">📞</div>
+        <h3 class="card-title">Asistente de voz IA</h3>
+        <p class="card-desc">Agente de voz que atiende llamadas, gestiona reservas y responde preguntas en tiempo real, con voz hiperrealista.</p>
+        <div class="card-tags" aria-label="Tecnologías">
+          <span class="tag">Voz IA</span>
+          <span class="tag">Tiempo real</span>
+          <span class="tag">24/7</span>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-1">
+        <p class="card-num" aria-hidden="true">02</p>
+        <div class="card-icon-wrap" aria-hidden="true">💬</div>
+        <h3 class="card-title">Automatización WhatsApp</h3>
+        <p class="card-desc">Bot inteligente que gestiona reservas, cancelaciones, preguntas frecuentes y seguimiento de clientes directamente desde WhatsApp Business.</p>
+        <div class="card-tags">
+          <span class="tag">Automatización</span>
+          <span class="tag">WhatsApp</span>
+          <span class="tag">Agente IA</span>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-2">
+        <p class="card-num" aria-hidden="true">03</p>
+        <div class="card-icon-wrap" aria-hidden="true">⚡</div>
+        <h3 class="card-title">Workflows automatizados</h3>
+        <p class="card-desc">Flujos de trabajo complejos que conectan tus herramientas existentes y eliminan por completo las tareas manuales y repetitivas.</p>
+        <div class="card-tags">
+          <span class="tag">Workflows</span>
+          <span class="tag">Integración</span>
+          <span class="tag">Sistemas</span>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-1">
+        <p class="card-num" aria-hidden="true">04</p>
+        <div class="card-icon-wrap" aria-hidden="true">✉️</div>
+        <h3 class="card-title">Comunicaciones inteligentes</h3>
+        <p class="card-desc">Correos automáticos, recordatorios, notificaciones y respuestas fuera de horario. Todo coordinado y enviado sin intervención humana.</p>
+        <div class="card-tags">
+          <span class="tag">Email</span>
+          <span class="tag">Notificaciones</span>
+          <span class="tag">IA</span>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-2">
+        <p class="card-num" aria-hidden="true">05</p>
+        <div class="card-icon-wrap" aria-hidden="true">📊</div>
+        <h3 class="card-title">Gestión de datos IA</h3>
+        <p class="card-desc">Cada interacción queda registrada y analizada. Sistema de CRM inteligente que aprende de tus clientes y mejora continuamente las respuestas.</p>
+        <div class="card-tags">
+          <span class="tag">CRM</span>
+          <span class="tag">Analytics</span>
+          <span class="tag">Tiempo real</span>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-3">
+        <p class="card-num" aria-hidden="true">06</p>
+        <div class="card-icon-wrap" aria-hidden="true">🔧</div>
+        <h3 class="card-title">Solución a medida</h3>
+        <p class="card-desc">Analizamos tu negocio, identificamos los procesos que más tiempo consumen y diseñamos la solución exacta que necesitas para escalar.</p>
+        <div class="card-tags">
+          <span class="tag">Custom</span>
+          <span class="tag">Consultoría</span>
+          <span class="tag">Estrategia</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ HOW IT WORKS ════════════ -->
+<section id="how" aria-labelledby="how-heading">
+  <div class="section-wrap">
+    <div class="reveal">
+      <p class="section-eyebrow">El proceso</p>
+      <h2 class="section-title" id="how-heading">
+        Simple para ti,<br><em>potente</em> por dentro
+      </h2>
+    </div>
+
+    <div class="how-layout">
+      <div class="steps-list" role="list" aria-label="Pasos del proceso">
+
+        <div class="step reveal" role="listitem">
+          <div class="step-num-wrap" aria-hidden="true">01</div>
+          <div class="step-body">
+            <h4>Análisis de tu negocio</h4>
+            <p>Nos reunimos para entender exactamente qué procesos consumen más tiempo y dónde la automatización con IA puede generar mayor impacto real.</p>
+          </div>
+        </div>
+
+        <div class="step reveal reveal-delay-1" role="listitem">
+          <div class="step-num-wrap" aria-hidden="true">02</div>
+          <div class="step-body">
+            <h4>Diseño del sistema</h4>
+            <p>Diseñamos un sistema a medida — workflows en n8n, agentes de voz con Vapi, o integraciones personalizadas — con tu tono, tu marca y tu lógica de negocio.</p>
+          </div>
+        </div>
+
+        <div class="step reveal reveal-delay-2" role="listitem">
+          <div class="step-num-wrap" aria-hidden="true">03</div>
+          <div class="step-body">
+            <h4>Integración sin fricciones</h4>
+            <p>Conectamos el sistema con tu calendario, tus herramientas actuales y tus canales de comunicación. Sin cambiar nada de lo que ya usas.</p>
+          </div>
+        </div>
+
+        <div class="step reveal reveal-delay-3" role="listitem">
+          <div class="step-num-wrap" aria-hidden="true">04</div>
+          <div class="step-body">
+            <h4>Operación y mejora continua</h4>
+            <p>Desde el primer día los sistemas trabajan solos. Monitorizamos, ajustamos y mejoramos continuamente para maximizar el rendimiento.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Workflow visual -->
+      <div class="how-visual reveal reveal-delay-2" aria-hidden="true">
+        <div class="terminal-bar">
+          <div class="t-dot red"></div>
+          <div class="t-dot amber"></div>
+          <div class="t-dot green"></div>
+          <span class="terminal-title">botsconia · sistema activo</span>
+        </div>
+        <div class="workflow-nodes">
+
+          <div class="w-node">
+            <div class="w-node-icon n8n">⚡</div>
+            <div class="w-node-info">
+              <div class="w-node-name">Motor de Automatización</div>
+              <div class="w-node-desc">orquestación · triggers · lógica</div>
+            </div>
+            <span class="w-node-status active">● activo</span>
+          </div>
+
+          <div class="w-connector"><div class="w-connector-line"></div></div>
+
+          <div class="w-node">
+            <div class="w-node-icon vapi">🎤</div>
+            <div class="w-node-info">
+              <div class="w-node-name">Asistente de Voz</div>
+              <div class="w-node-desc">llamadas · reservas · respuestas</div>
+            </div>
+            <span class="w-node-status running">◐ procesando</span>
+          </div>
+
+          <div class="w-connector"><div class="w-connector-line"></div></div>
+
+          <div class="w-node">
+            <div class="w-node-icon ai">🧠</div>
+            <div class="w-node-info">
+              <div class="w-node-name">Agente Inteligente</div>
+              <div class="w-node-desc">razonamiento · decisión · acción</div>
+            </div>
+            <span class="w-node-status active">● activo</span>
+          </div>
+
+          <div class="w-connector"><div class="w-connector-line"></div></div>
+
+          <div class="w-node">
+            <div class="w-node-icon db">📊</div>
+            <div class="w-node-info">
+              <div class="w-node-name">Base de Datos</div>
+              <div class="w-node-desc">clientes · historial · analytics</div>
+            </div>
+            <span class="w-node-status ready">sincronizado</span>
+          </div>
+
+          <div class="w-connector"><div class="w-connector-line"></div></div>
+
+          <div class="w-node">
+            <div class="w-node-icon msg">💬</div>
+            <div class="w-node-info">
+              <div class="w-node-name">Canales de Salida</div>
+              <div class="w-node-desc">email · mensajería · notificaciones</div>
+            </div>
+            <span class="w-node-status active">● activo</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ CAPABILITIES ════════════ -->
+<section id="capabilities" aria-labelledby="capabilities-heading">
+  <div class="section-wrap">
+    <div class="reveal" style="text-align:center; margin-bottom: 60px;">
+      <p class="section-eyebrow" style="justify-content:center;">Tecnología</p>
+      <h2 class="section-title" id="capabilities-heading" style="max-width:540px;margin:0 auto;">Las herramientas que<br>hacen posible lo <em>imposible</em></h2>
+    </div>
+  </div>
+
+  <div class="caps-grid">
+    <div class="cap-item reveal">
+      <div class="cap-icon" aria-hidden="true">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3 class="cap-title">Automatización · Workflows</h3>
+      <p class="cap-desc">Automatizaciones complejas que conectan cientos de servicios y aplican lógica de negocio avanzada sin código frágil ni dependencias innecesarias.</p>
+    </div>
+    <div class="cap-item reveal reveal-delay-1">
+      <div class="cap-icon" aria-hidden="true">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+      </div>
+      <h3 class="cap-title">Asistentes de Voz IA</h3>
+      <p class="cap-desc">Agentes de voz que atienden llamadas en tiempo real con voz hiperrealista. Comprensión contextual y acción inmediata sin intervención humana.</p>
+    </div>
+    <div class="cap-item reveal reveal-delay-2">
+      <div class="cap-icon" aria-hidden="true">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+      </div>
+      <h3 class="cap-title">Agentes Inteligentes</h3>
+      <p class="cap-desc">Agentes autónomos basados en LLMs que razonan, toman decisiones y ejecutan tareas complejas de principio a fin sin supervisión constante.</p>
+    </div>
+    <div class="cap-item reveal reveal-delay-3">
+      <div class="cap-icon" aria-hidden="true">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3 class="cap-title">Integración de Sistemas</h3>
+      <p class="cap-desc">Conectamos tu CRM, calendario, e-commerce, ERP y cualquier herramienta que uses. Un ecosistema unificado donde todo fluye automáticamente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ TEAM ════════════ -->
+<section id="team" aria-labelledby="team-heading">
+  <div class="section-wrap">
+    <div class="team-header">
+      <div class="reveal">
+        <p class="section-eyebrow">Las personas detrás</p>
+        <h2 class="section-title" id="team-heading">
+          Adrián & David
+        </h2>
+      </div>
+      <p class="section-desc reveal reveal-delay-2">
+        Dos personas que trabajan a diario en automatización e inteligencia artificial. Botsconia es nuestra apuesta por un futuro donde las empresas trabajan más inteligente, no más duro.
+      </p>
+    </div>
+
+    <div class="team-grid">
+
+      <article class="team-card reveal">
+        <div class="team-avatar green" aria-hidden="true">AI</div>
+        <div class="team-role-badge" aria-label="Rol: Co-fundador">Co-fundador</div>
+        <h3 class="team-name">Adrián Iglesias</h3>
+        <p class="team-title">Automatización · Workflows · n8n</p>
+        <p class="team-bio">
+          Adrián trabaja en el diseño y construcción de flujos de automatización complejos. Su área es convertir procesos manuales y repetitivos en sistemas inteligentes que funcionan solos.
+        </p>
+        <div class="team-skills">
+          <span class="tag">Workflows</span>
+          <span class="tag">Automatización</span>
+          <span class="tag">Integraciones</span>
+          <span class="tag">Sistemas</span>
+        </div>
+        <div class="team-card-deco" aria-hidden="true"></div>
+      </article>
+
+      <article class="team-card reveal reveal-delay-2">
+        <div class="team-avatar" aria-hidden="true">DN</div>
+        <div class="team-role-badge" aria-label="Rol: Co-fundador">Co-fundador</div>
+        <h3 class="team-name">David Noori</h3>
+        <p class="team-title">Inteligencia Artificial · Voz IA · Agentes</p>
+        <p class="team-bio">
+          David trabaja en la parte de inteligencia artificial: agentes autónomos, asistentes de voz y la estrategia para aplicar IA donde realmente transforma un negocio.
+        </p>
+        <div class="team-skills">
+          <span class="tag">Voz IA</span>
+          <span class="tag">Agentes IA</span>
+          <span class="tag">LLMs</span>
+          <span class="tag">Estrategia</span>
+        </div>
+        <div class="team-card-deco" aria-hidden="true"></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ CONTACT ════════════ -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="contact-wrap">
+
+    <div class="contact-left reveal">
+      <p class="section-eyebrow">Contacto</p>
+      <h2 class="section-title" id="contact-heading">
+        ¿Listo para<br>automatizar?
+      </h2>
+      <p class="contact-text">
+        Cuéntanos qué procesos quieres automatizar. En 48 horas te presentamos cómo la IA puede transformarlos, sin compromiso.
+      </p>
+      <div class="contact-actions">
+        <a href="mailto:botsconia@gmail.com" class="btn-light">
+          Escribir un email
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="mailto:botsconia@gmail.com" class="contact-email-link">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          botsconia@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right reveal reveal-delay-2">
+
+      <div class="contact-card">
+        <div class="contact-card-icon" aria-hidden="true">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="contact-card-body">
+          <h4>Consulta inicial gratuita</h4>
+          <p>Analizamos tus procesos actuales y te explicamos exactamente qué se puede automatizar y qué impacto real tendría en tu negocio.</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-card-icon" aria-hidden="true">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="contact-card-body">
+          <h4>Respuesta en 48 horas</h4>
+          <p>Revisamos tu caso y te presentamos una propuesta clara con las soluciones de automatización más adecuadas para tu empresa.</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-card-icon" aria-hidden="true">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="contact-card-body">
+          <h4>Implementación sin interrupciones</h4>
+          <p>Integramos los sistemas en tu operativa actual sin parar tu negocio ni requerir formación técnica de tu equipo.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ FOOTER ════════════ -->
+<footer>
+  <span class="footer-logo"><span>Bot</span>sconia</span>
+  <ul class="footer-links" role="list">
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#how">Proceso</a></li>
+    <li><a href="#team">Equipo</a></li>
+    <li><a href="mailto:botsconia@gmail.com">Contacto</a></li>
+  </ul>
+  <span class="footer-copy">© 2025 Botsconia · Adrián Iglesias & David Noori</span>
+</footer>
+
+
+<script src="botsconia.js"></script>
+</body>
+</html>
